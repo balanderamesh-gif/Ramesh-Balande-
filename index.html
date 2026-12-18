@@ -27,9 +27,44 @@
 <article class="card"><div class="symbol">03</div><h3 data-mr="दिवाणी प्रॅक्टिस" data-en="Civil practice">दिवाणी प्रॅक्टिस</h3><p data-mr="दावे, अर्ज, प्राथमिक प्रक्रिया आणि सुनावणीची तयारी." data-en="Claims, applications, core procedure and hearing preparation.">दावे, अर्ज, प्राथमिक प्रक्रिया आणि सुनावणीची तयारी.</p></article>
 </div><div class="notice" style="margin-top:20px" data-mr="महत्त्वाची सूचना: ही वेबसाइट शैक्षणिक माहिती व अभ्यासासाठी आहे. प्रत्यक्ष प्रकरणात लागू कायदा, अद्ययावत दुरुस्त्या, बंधनकारक निर्णय आणि स्थानिक न्यायालयीन नियम तपासूनच सल्ला द्यावा." data-en="Important: This website is for education and study. For an actual matter, verify applicable law, current amendments, binding decisions and local court rules before advising.">महत्त्वाची सूचना: ही वेबसाइट शैक्षणिक माहिती व अभ्यासासाठी आहे. प्रत्यक्ष प्रकरणात लागू कायदा, अद्ययावत दुरुस्त्या, बंधनकारक निर्णय आणि स्थानिक न्यायालयीन नियम तपासूनच सल्ला द्यावा.</div></div></section>
 <section class="section cta" id="about"><div class="wrap cta-inner"><div><h2>Advocate Guide</h2><p class="sub" data-mr="लेखक व संकल्पना: अॅड. रमेश सं. बलांडे" data-en="Created by: Adv. Ramesh S. Balande">लेखक व संकल्पना: अॅड. रमेश सं. बलांडे</p><p class="sub" data-mr="ज्युनिअर वकिलांसाठी उपयुक्त, स्पष्ट आणि व्यवहाराधारित शिकण्याचे व्यासपीठ." data-en="A practical, clear learning resource for junior advocates.">ज्युनिअर वकिलांसाठी उपयुक्त, स्पष्ट आणि व्यवहाराधारित शिकण्याचे व्यासपीठ.</p></div><a class="btn primary" href="#home" data-mr="पृष्ठाच्या सुरुवातीला ↑" data-en="Back to top ↑">पृष्ठाच्या सुरुवातीला ↑</a></div></section>
+
+<section class="section" id="account" style="background:#fff">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Member Account | सदस्य खाते</h2><p class="sub">Create a free Advocate Guide account or sign in with your email.</p></div></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start">
+      <div class="card">
+        <h3 id="authTitle">Create your free account</h3>
+        <p id="authHelp">Register with your email address. You must verify your email before signing in.</p>
+        <form id="authForm">
+          <label for="authName">Full name (optional)</label><input id="authName" name="name" autocomplete="name" maxlength="80" style="width:100%;padding:11px;margin:6px 0 12px;border:1px solid var(--line);border-radius:8px">
+          <label for="authEmail">Email address</label><input id="authEmail" name="email" type="email" autocomplete="email" required maxlength="254" style="width:100%;padding:11px;margin:6px 0 12px;border:1px solid var(--line);border-radius:8px">
+          <label for="authPassword">Password</label><input id="authPassword" name="password" type="password" autocomplete="new-password" minlength="10" required style="width:100%;padding:11px;margin:6px 0 12px;border:1px solid var(--line);border-radius:8px">
+          <div id="authStatus" class="notice" role="status" aria-live="polite" style="display:none;margin:12px 0"></div>
+          <button class="btn primary" id="authSubmit" type="submit">Create free account</button>
+        </form>
+        <div class="actions" style="margin-top:14px">
+          <button class="btn secondary" id="showLogin" type="button" style="color:var(--navy);border-color:var(--line)">I already have an account</button>
+          <button class="btn secondary" id="showSignup" type="button" style="color:var(--navy);border-color:var(--line);display:none">Create account</button>
+          <button class="btn secondary" id="forgotPassword" type="button" style="color:var(--navy);border-color:var(--line)">Forgot password?</button>
+        </div>
+      </div>
+      <div class="card" id="accountPanel">
+        <h3>Account status</h3>
+        <p id="accountState">You are browsing as a guest. Sign in to access your account.</p>
+        <div id="signedInPanel" hidden>
+          <p><strong id="memberEmail"></strong></p>
+          <p>Free membership · Advocate Guide</p>
+          <button class="btn primary" id="signOut" type="button">Sign out</button>
+        </div>
+        <p class="small" style="color:var(--muted);margin-top:18px">Your account is free. Do not share your password or verification links. Access to paid or restricted features is not enabled.</p>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="footer"><div class="wrap footer-row"><div>© <span id="year"></span> Advocate Guide · Adv. Ramesh S. Balande</div><div class="small" data-mr="शैक्षणिक वापरासाठी · कायदेशीर सल्ल्याचा पर्याय नाही" data-en="For educational use · Not a substitute for legal advice">शैक्षणिक वापरासाठी · कायदेशीर सल्ल्याचा पर्याय नाही</div></div></footer>
 <script>
 const toggle=document.getElementById('langToggle');let lang='mr';toggle.addEventListener('click',()=>{lang=lang==='mr'?'en':'mr';document.documentElement.lang=lang;document.querySelectorAll('[data-mr]').forEach(el=>{el.textContent=el.dataset[lang]});toggle.textContent=lang==='mr'?'English':'मराठी'});document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<script type="module" src="./auth.js"></script>
 </body></html>
