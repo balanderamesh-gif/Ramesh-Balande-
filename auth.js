@@ -35,6 +35,7 @@ function clearMessage() {
 function setMode(next) {
   mode = next;
   clearMessage();
+  if (mode === "recovery") { form.hidden = false; signedInPanel.hidden = true; }
   const signup = mode === "signup";
   const recovery = mode === "recovery";
   title.textContent = signup ? "Create your free account" : recovery ? "Set a new password" : "Sign in";
